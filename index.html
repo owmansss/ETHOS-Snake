@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ETHOS Snake Game</title>
+    <!-- Tailwind CSS for utility classes -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for the retro style -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Link to your external stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Confetti library for celebration animation -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  </head>
+  <body class="flex flex-col items-center justify-center h-screen p-4">
+    <div class="text-center mb-4">
+      <h1 class="text-4xl mb-2">ETHOS Snake Game</h1>
+      <h1>GET your code after reaching 10 points</h1>
+      <br />
+      <div class="text-2xl">SCORE: <span id="score">0</span></div>
+    </div>
+
+    <div id="game-board" class="w-full max-w-4xl aspect-[15/10]"></div>
+
+    <!-- Touch controls for mobile -->
+    <div class="touch-controls sm:hidden">
+      <button id="btn-up" class="touch-btn up">▲</button>
+      <button id="btn-left" class="touch-btn left">◄</button>
+      <button id="btn-down" class="touch-btn down">▼</button>
+      <button id="btn-right" class="touch-btn right">►</button>
+    </div>
+
+    <!-- Start Game Modal -->
+    <div id="startModal" class="modal">
+      <div class="modal-content">
+        <h2 class="text-3xl font-bold mb-4">Welcome to Snake!</h2>
+        <p class="mb-6">Use Arrow Keys or WASD to move.</p>
+        <button id="startGameBtn" class="modal-button">Start Game</button>
+      </div>
+    </div>
+
+    <!-- Game Over Modal -->
+    <div id="gameOverModal" class="modal">
+      <div class="modal-content">
+        <h2 id="gameOverTitle" class="text-3xl font-bold mb-4">GAME OVER</h2>
+        <p id="finalScore" class="text-xl mb-2"></p>
+        <div id="reward-container" class="hidden">
+          <p>You scored 10 or more! Here's your code:</p>
+          <div id="rewardCode" class="code-display"></div>
+        </div>
+        <button id="playAgainBtn" class="modal-button">Play Again</button>
+      </div>
+    </div>
+
+    <!-- Link to your external JavaScript file -->
+    <script src="script.js"></script>
+  </body>
+
+  <h1>
+    Created by
+    <a href="https://x.com/ayoofo0" target="_blank" rel="noopener noreferrer"
+      >@ayoofo0</a
+    >
+  </h1>
+</html>
